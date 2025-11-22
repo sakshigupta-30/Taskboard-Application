@@ -1,0 +1,16 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/auth/login": "pages/auth/login.js",
+  "/api/auth/register": "pages/api/auth/register.js",
+  "/boards": "pages/boards.js",
+  "/auth/register": "pages/auth/register.js",
+  "/api/auth/login": "pages/api/auth/login.js",
+  "/api/boards": "pages/api/boards.js",
+  "/api/auth/me": "pages/api/auth/me.js",
+  "/boards/[id]": "pages/boards/[id].js",
+  "/api/boards/[boardId]/recommendations": "pages/api/boards/[boardId]/recommendations.js",
+  "/api/boards/[boardId]": "pages/api/boards/[boardId].js",
+  "/api/auth/logout": "pages/api/auth/logout.js"
+}
